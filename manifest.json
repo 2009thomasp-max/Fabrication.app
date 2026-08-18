@@ -1,0 +1,12 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Enterprise Fabrication Master",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "Enterprise Fabrication Master",
+  "start_url": "/",
+  "theme_color": "#ffffff",
+  "description": "Advanced ASME B16.5 &amp; Blueprint Evaluation System"
+}
